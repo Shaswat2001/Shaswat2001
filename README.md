@@ -22,11 +22,11 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://rlmesh.dev/"><img src="./assets/rlmesh.svg" width="100%" alt="RLMesh distributes policy evaluations across machines."></a>
-      <p>RLMesh powers the leaderboard. I added <a href="https://github.com/ArenaX-Labs/rlmesh/pull/16">model seeding</a> for repeatable runs.</p>
+      <p>Physical AI evaluation infrastructure at scale.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Shaswat2001/robosmith"><img src="./assets/robosmith.svg" width="100%" alt="RoboSmith. A robot arm picks up a red cube."></a>
-      <p>I built RoboSmith to train a policy from a prompt like “pick up the red cube.”</p>
+      <p>Turn your prompts to fully trained policy.”</p>
     </td>
   </tr>
   <tr>
@@ -36,7 +36,3 @@
 </table>
 
 <p align="center">Off the clock, I play badminton, follow Formula 1, and listen to pop rock and K-pop.</p>
-
-
-Search files
-
