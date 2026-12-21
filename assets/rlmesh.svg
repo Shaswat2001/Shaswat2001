@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="264" viewBox="0 0 960 264" role="img" aria-label="RLMesh · Distributed evaluation for robot policies">
+<title>RLMesh · Distributed evaluation for robot policies</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#f2f7fc} .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0a121d"/><stop offset="1" stop-color="#0d2030"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#577886" opacity=".3"/></pattern>
+<g id="logo"><path d="M6.5 6.5h19v19h-19zM6.5 6.5l19 19m0-19-19 19" stroke="#a3dce8" stroke-width="1.5" fill="none" opacity=".7"/><g fill="#dbf8ff"><circle cx="6.5" cy="6.5" r="2.4"/><circle cx="25.5" cy="6.5" r="2.4"/><circle cx="6.5" cy="25.5" r="2.4"/><circle cx="25.5" cy="25.5" r="2.4"/><circle cx="16" cy="16" r="3" fill="#62d3ed"/></g></g>
+</defs>
+<style>
+@keyframes travel{to{stroke-dashoffset:-100}} .flow{animation:travel 4.4s linear infinite}
+@keyframes fill{0%,5%{opacity:.14}9%,54%{opacity:1}61%,100%{opacity:.14}}.block{animation:fill 7.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.2}}.pulse{animation:pulse 2.2s ease-in-out infinite}
+</style>
+<rect width="960" height="264" rx="18" fill="url(#bg)"/>
+<rect x="385" width="575" height="264" rx="18" fill="url(#grid)"/>
+<use xlink:href="#logo" transform="translate(32 41) scale(1.95)"/>
+<text x="108" y="90" font-size="49" font-weight="700" letter-spacing="-1.8">RLMesh</text>
+<text x="40" y="136" font-size="23" style="fill:#cbdde7">Distributed policy evaluation</text>
+<g font-size="17" class="mono">
+<rect x="41" y="177" width="13" height="13" rx="3" fill="#ffb55f"/><text x="66" y="190" style="fill:#d2e0e9">Environment step</text>
+<rect x="41" y="207" width="13" height="13" rx="3" fill="#6ed6e7"/><text x="66" y="220" style="fill:#d2e0e9">Model inference</text>
+</g>
+<g>
+<path d="M443 44 C513 44 511 132 582 132 S659 44 721 44" stroke="#3c5b6c" stroke-width="1.8" fill="none"/>
+<path class="flow" style="animation-delay:-0s" d="M443 44 C513 44 511 132 582 132 S659 44 721 44" pathLength="100" stroke="#6ed6e7" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 49" stroke-dashoffset="0" fill="none"/>
+<rect x="420" y="33" width="23" height="22" rx="6" fill="#192f3d" stroke="#577485"/><circle cx="431.5" cy="44" r="4.5" fill="#6ed6e7"/>
+<rect x="721" y="31" width="197" height="26" rx="6" fill="#0d1c29" stroke="#304757"/>
+<rect x="726" y="36" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-7.60s"/><rect x="749.7" y="36" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-7.17s"/><rect x="773.4" y="36" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-6.74s"/><rect x="797.1" y="36" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-6.31s"/><rect x="820.8" y="36" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-5.88s"/><rect x="844.5" y="36" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-5.45s"/><rect x="868.2" y="36" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".18" class="block" style="animation-delay:-5.02s"/><rect x="891.9" y="36" width="20" height="16" rx="3" fill="#ffb55f" opacity=".18" class="block" style="animation-delay:-4.59s"/>
+</g>
+<g>
+<path d="M443 88 C513 88 511 132 582 132 S659 88 721 88" stroke="#3c5b6c" stroke-width="1.8" fill="none"/>
+<path class="flow" style="animation-delay:-0.74s" d="M443 88 C513 88 511 132 582 132 S659 88 721 88" pathLength="100" stroke="#ffb55f" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 49" stroke-dashoffset="7" fill="none"/>
+<rect x="420" y="77" width="23" height="22" rx="6" fill="#192f3d" stroke="#577485"/><circle cx="431.5" cy="88" r="4.5" fill="#ffb55f"/>
+<rect x="721" y="75" width="197" height="26" rx="6" fill="#0d1c29" stroke="#304757"/>
+<rect x="726" y="80" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-7.07s"/><rect x="749.7" y="80" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-6.64s"/><rect x="773.4" y="80" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-6.21s"/><rect x="797.1" y="80" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-5.78s"/><rect x="820.8" y="80" width="20" height="16" rx="3" fill="#ffb55f" opacity=".18" class="block" style="animation-delay:-5.35s"/><rect x="844.5" y="80" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".18" class="block" style="animation-delay:-4.92s"/><rect x="868.2" y="80" width="20" height="16" rx="3" fill="#ffb55f" opacity=".18" class="block" style="animation-delay:-4.49s"/><rect x="891.9" y="80" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".18" class="block" style="animation-delay:-4.06s"/>
+</g>
+<g>
+<path d="M443 132 C513 132 511 132 582 132 S659 132 721 132" stroke="#3c5b6c" stroke-width="1.8" fill="none"/>
+<path class="flow" style="animation-delay:-1.48s" d="M443 132 C513 132 511 132 582 132 S659 132 721 132" pathLength="100" stroke="#6ed6e7" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 49" stroke-dashoffset="14" fill="none"/>
+<rect x="420" y="121" width="23" height="22" rx="6" fill="#192f3d" stroke="#577485"/><circle cx="431.5" cy="132" r="4.5" fill="#6ed6e7"/>
+<rect x="721" y="119" width="197" height="26" rx="6" fill="#0d1c29" stroke="#304757"/>
+<rect x="726" y="124" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-6.54s"/><rect x="749.7" y="124" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-6.11s"/><rect x="773.4" y="124" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-5.68s"/><rect x="797.1" y="124" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-5.25s"/><rect x="820.8" y="124" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-4.82s"/><rect x="844.5" y="124" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-4.39s"/><rect x="868.2" y="124" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-3.96s"/><rect x="891.9" y="124" width="20" height="16" rx="3" fill="#ffb55f" opacity=".18" class="block" style="animation-delay:-3.53s"/>
+</g>
+<g>
+<path d="M443 176 C513 176 511 132 582 132 S659 176 721 176" stroke="#3c5b6c" stroke-width="1.8" fill="none"/>
+<path class="flow" style="animation-delay:-2.2199999999999998s" d="M443 176 C513 176 511 132 582 132 S659 176 721 176" pathLength="100" stroke="#ffb55f" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 49" stroke-dashoffset="21" fill="none"/>
+<rect x="420" y="165" width="23" height="22" rx="6" fill="#192f3d" stroke="#577485"/><circle cx="431.5" cy="176" r="4.5" fill="#ffb55f"/>
+<rect x="721" y="163" width="197" height="26" rx="6" fill="#0d1c29" stroke="#304757"/>
+<rect x="726" y="168" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-6.01s"/><rect x="749.7" y="168" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-5.58s"/><rect x="773.4" y="168" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-5.15s"/><rect x="797.1" y="168" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-4.72s"/><rect x="820.8" y="168" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-4.29s"/><rect x="844.5" y="168" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".18" class="block" style="animation-delay:-3.86s"/><rect x="868.2" y="168" width="20" height="16" rx="3" fill="#ffb55f" opacity=".18" class="block" style="animation-delay:-3.43s"/><rect x="891.9" y="168" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".18" class="block" style="animation-delay:-3.00s"/>
+</g>
+<g>
+<path d="M443 220 C513 220 511 132 582 132 S659 220 721 220" stroke="#3c5b6c" stroke-width="1.8" fill="none"/>
+<path class="flow" style="animation-delay:-2.96s" d="M443 220 C513 220 511 132 582 132 S659 220 721 220" pathLength="100" stroke="#6ed6e7" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 49" stroke-dashoffset="28" fill="none"/>
+<rect x="420" y="209" width="23" height="22" rx="6" fill="#192f3d" stroke="#577485"/><circle cx="431.5" cy="220" r="4.5" fill="#6ed6e7"/>
+<rect x="721" y="207" width="197" height="26" rx="6" fill="#0d1c29" stroke="#304757"/>
+<rect x="726" y="212" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-5.48s"/><rect x="749.7" y="212" width="20" height="16" rx="3" fill="#ffb55f" opacity=".97" class="block" style="animation-delay:-5.05s"/><rect x="773.4" y="212" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".97" class="block" style="animation-delay:-4.62s"/><rect x="797.1" y="212" width="20" height="16" rx="3" fill="#ffb55f" opacity=".18" class="block" style="animation-delay:-4.19s"/><rect x="820.8" y="212" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".18" class="block" style="animation-delay:-3.76s"/><rect x="844.5" y="212" width="20" height="16" rx="3" fill="#ffb55f" opacity=".18" class="block" style="animation-delay:-3.33s"/><rect x="868.2" y="212" width="20" height="16" rx="3" fill="#6ed6e7" opacity=".18" class="block" style="animation-delay:-2.90s"/><rect x="891.9" y="212" width="20" height="16" rx="3" fill="#ffb55f" opacity=".18" class="block" style="animation-delay:-2.47s"/>
+</g>
+<rect x="539" y="89" width="86" height="86" rx="26" stroke="#458597" stroke-width="2" fill="#102535" opacity=".6" class="pulse"/>
+<rect x="546" y="96" width="72" height="72" rx="20" fill="#183348" stroke="#6ed6e7" stroke-width="2"/>
+<use xlink:href="#logo" transform="translate(554 104) scale(1.75)"/>
+</svg>

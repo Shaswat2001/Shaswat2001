@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="264" viewBox="0 0 960 264" role="img" aria-label="RoboSmith · A robot arm picks up a red cube from a natural language task">
+<title>RoboSmith · A robot arm picks up a red cube from a natural language task</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#f2f7fc} .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg"><stop stop-color="#07111f"/><stop offset="1" stop-color="#092731"/></linearGradient>
+<linearGradient id="brand"><stop stop-color="#2dd4bf"/><stop offset=".55" stop-color="#22d3ee"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<linearGradient id="metal" x2=".2" y2="1"><stop stop-color="#ffffff"/><stop offset=".63" stop-color="#c4d5df"/><stop offset="1" stop-color="#8096a7"/></linearGradient>
+<linearGradient id="base" x2="1" y2="0"><stop stop-color="#486374"/><stop offset=".45" stop-color="#9cb2bc"/><stop offset="1" stop-color="#334c5e"/></linearGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+<mask id="floor"><rect x="448" y="134" width="512" height="130" rx="18" fill="url(#fade)"/></mask>
+<g id="joint"><circle r="22" stroke="#0a1d2c" stroke-width="3" fill="url(#metal)"/><circle r="15" fill="#122e3e" stroke="#516575" stroke-width="2"/><circle r="9" fill="#214859" stroke="#49dcc8" stroke-width="2.5"/><circle r="3" fill="#bbfdf1"/></g>
+</defs>
+<style>
+@keyframes shoulder{0%,15%,80%,100%{transform:rotate(0deg)}40%,55%{transform:rotate(-7.68deg)}}
+@keyframes elbow{0%,15%,80%,100%{transform:rotate(0deg)}40%,55%{transform:rotate(-10.12deg)}}
+@keyframes wrist{0%,15%,80%,100%{transform:rotate(0deg)}40%,55%{transform:rotate(17.8deg)}}
+@keyframes cube{0%,15%,80%,100%{transform:translateY(0)}40%,55%{transform:translateY(57px)}}
+@keyframes left{0%,41%,54%,100%{transform:translateX(0)}46%,49%{transform:translateX(-9px)}}
+@keyframes right{0%,41%,54%,100%{transform:translateX(0)}46%,49%{transform:translateX(9px)}}
+.shoulder,.elbow,.wrist,.cube,.left,.right{animation-duration:5.5s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.shoulder{animation-name:shoulder}.elbow{animation-name:elbow}.wrist{animation-name:wrist}.cube{animation-name:cube}.left{animation-name:left}.right{animation-name:right}
+</style>
+<rect width="960" height="264" rx="18" fill="url(#bg)"/>
+<g mask="url(#floor)" fill="none" stroke="#418d92" stroke-width="1" opacity=".55"><path d="M-300 264l390 -135m10 135-390 -135"/><path d="M-258 264l390 -135m10 135-390 -135"/><path d="M-216 264l390 -135m10 135-390 -135"/><path d="M-174 264l390 -135m10 135-390 -135"/><path d="M-132 264l390 -135m10 135-390 -135"/><path d="M-90 264l390 -135m10 135-390 -135"/><path d="M-48 264l390 -135m10 135-390 -135"/><path d="M-6 264l390 -135m10 135-390 -135"/><path d="M36 264l390 -135m10 135-390 -135"/><path d="M78 264l390 -135m10 135-390 -135"/><path d="M120 264l390 -135m10 135-390 -135"/><path d="M162 264l390 -135m10 135-390 -135"/><path d="M204 264l390 -135m10 135-390 -135"/><path d="M246 264l390 -135m10 135-390 -135"/><path d="M288 264l390 -135m10 135-390 -135"/><path d="M330 264l390 -135m10 135-390 -135"/><path d="M372 264l390 -135m10 135-390 -135"/><path d="M414 264l390 -135m10 135-390 -135"/><path d="M456 264l390 -135m10 135-390 -135"/><path d="M498 264l390 -135m10 135-390 -135"/><path d="M540 264l390 -135m10 135-390 -135"/><path d="M582 264l390 -135m10 135-390 -135"/><path d="M624 264l390 -135m10 135-390 -135"/><path d="M666 264l390 -135m10 135-390 -135"/><path d="M708 264l390 -135m10 135-390 -135"/><path d="M750 264l390 -135m10 135-390 -135"/></g>
+<g transform="translate(7 22) scale(.44)"><path d="M124 52 L124 28 L136 28 L136 52" fill="#2dd4bf"></path><rect x="72" y="52" width="116" height="86" rx="20" fill="#2dd4bf"></rect><circle cx="110" cy="92" r="15" fill="none" stroke="#07111f" stroke-width="7"></circle><circle cx="150" cy="92" r="15" fill="none" stroke="#07111f" stroke-width="7"></circle><rect x="84" y="158" width="92" height="48" rx="13" fill="#14b8a6" opacity="0.95"></rect><rect x="105" y="172" width="51" height="7" rx="3.5" fill="none" stroke="#07111f" stroke-width="4"></rect><rect x="105" y="188" width="35" height="7" rx="3.5" fill="none" stroke="#07111f" stroke-width="4"></rect></g>
+<text class="mono" x="114" y="90" font-size="49" letter-spacing="-2"><tspan font-weight="bold" fill="url(#brand)">Robo</tspan><tspan fill="#e2e8f0">Smith</tspan></text>
+<text x="40" y="140" font-size="23" style="fill:#cbdde7">From a task to a trained policy</text>
+<text class="mono" x="40" y="193" font-size="19" style="fill:#5eead4">$ robosmith run --task</text>
+<text class="mono" x="40" y="221" font-size="19" style="fill:#f1f5f9">"Pick up the red cube"</text>
+<ellipse cx="843" cy="226" rx="73" ry="12" fill="#020c17" opacity=".6"/>
+<path d="M786 211v13q57 21 112 0v-13Z" fill="#0a1b27" stroke="#436574" stroke-width="2"/>
+<ellipse cx="842" cy="211" rx="56" ry="11" fill="#527383"/>
+<path d="M799 212l12 -33h62l12 33q-43 14-86 0" fill="url(#base)"/>
+<path d="M804 202q38 10 76 0" stroke="#23e1c5" stroke-width="3" fill="none"/>
+<ellipse cx="610" cy="224" rx="56" ry="12" fill="#153d43" stroke="#2dd4bf" stroke-dasharray="5 6" opacity=".8"/>
+<ellipse cx="610" cy="224" rx="30" ry="6" fill="#020c17" opacity=".5"/>
+<g class="cube"><g transform="translate(610 146)"><path d="M-21 -13 0 -21 21 -13 0 -5Z" fill="#ff9988"/><path d="M-21 -13 0 -5V21l-21 -8Z" fill="#fc5149"/><path d="M21 -13 0 -5V21l21 -8Z" fill="#c52536"/><path d="M-21 -13 0 -5 21 -13M0 -5V21" fill="none" stroke="#ffaba2" stroke-width="1.2"/></g></g>
+<g transform="translate(842 188)"><g class="shoulder">
+<path d="M0 0L-79 -131" stroke="#061827" stroke-width="52" stroke-linecap="round"/>
+<path d="M0 0L-79 -131" stroke="url(#metal)" stroke-width="46" stroke-linecap="round"/>
+<path d="M-17 -29L-60 -100" stroke="#243e51" stroke-width="13" stroke-linecap="round"/>
+<path d="M-19 -32L-43 -71" stroke="#34d4c5" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(-79 -131)"><g class="elbow">
+<path d="M0 0L-153 31" stroke="#061827" stroke-width="42" stroke-linecap="round"/>
+<path d="M0 0L-153 31" stroke="url(#metal)" stroke-width="37" stroke-linecap="round"/>
+<path d="M-33 7L-112 23" stroke="#8ba4b5" stroke-width="6" stroke-linecap="round"/>
+<path d="M-112 4l7 37M-120 6l7 36" stroke="#213c4b" stroke-width="4"/>
+<g transform="translate(-153 31)"><g class="wrist">
+<rect x="-14" y="1" width="28" height="25" rx="6" fill="url(#base)"/>
+<rect x="-35" y="21" width="70" height="13" rx="5" fill="#58798a" stroke="#0a1824" stroke-width="2"/>
+<path class="left" d="M-28 32v23l5 4" stroke="#deeaf0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path class="right" d="M28 32v23l-5 4" stroke="#deeaf0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<use xlink:href="#joint" transform="scale(.76)"/>
+</g></g>
+</g><use xlink:href="#joint"/></g>
+</g><use xlink:href="#joint" transform="scale(1.19)"/></g>
+</svg>
