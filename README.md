@@ -26,7 +26,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Shaswat2001/robosmith"><img src="./assets/robosmith.svg" width="100%" alt="RoboSmith. A robot arm picks up a red cube."></a>
-      <p>Turn your prompts to fully trained policy.”</p>
+      <p>Turn your prompts to fully trained policy.</p>
     </td>
   </tr>
   <tr>
