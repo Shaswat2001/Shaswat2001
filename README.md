@@ -4,7 +4,7 @@
 
 <p align="center">I’m the <strong>Lead Machine Learning Researcher</strong> at <a href="https://www.arenaxlabs.com">ArenaX Labs</a>, where I fine-tune and evaluate Physical AI models.</p>
 
-<p align="center">My current focus is <strong>robot safety</strong>. I study how these models respond to uncertain scenarios and whether test-time safety methods help such models to behave correctly without harming their surroundings while still completing the task.</p>
+<p align="center">My current focus is <strong>robot safety</strong>. I study how Physical AI models respond to uncertain scenarios and whether test-time safety methods help such models to behave correctly without harming their surroundings while still completing the task.</p>
 
 <p align="center">I earned my <a href="https://hdl.handle.net/10012/21622">MASc in Mechanical Engineering</a> at the <strong>University of Waterloo</strong>, where I trained reinforcement learning models to control aerial robots and plan their flight paths.</p>
 
